@@ -10,4 +10,7 @@ MESA                                                                            
 7. Pin: Spindle Dir - &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &nbsp; wired to    DI2 (F3.0.01 = 11 FWD / REV switching signal)
 8. Pin: Spindle Dir + &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp;&nbsp; wired to    CM
 
+F0.3.33 = 1 (External control)
+
+
 ![terminals](https://user-images.githubusercontent.com/546095/156333138-f845ad71-4fbf-45cd-8622-9e0b19844023.png)
