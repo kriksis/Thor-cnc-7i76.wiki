@@ -53,7 +53,7 @@ cd ..
 sudo dpkg -i linuxcnc-uspace_2.9.0~pre0_amd64.deb
 ```
 
-### Installation of QtPyVCP:
+### Installation of QtPyVCP
 These packages should be installed prior to attempting to install QtPyVCP.
 ```
 sudo apt install python3-pyqt5 python3-dbus.mainloop.pyqt5 python3-pyqt5.qtopengl python3-pyqt5.qsci python3-pyqt5.qtmultimedia 
@@ -76,7 +76,7 @@ Confirm that QtPyVCP installed correctly and is available by running:
 qtpyvcp -h
 qtpyvcp -i
 ```
-### Installation of ProbeBasic GUI:
+### Installation of ProbeBasic GUI
 ```
 cd ~/dev
 git clone https://github.com/kcjengr/probe_basic.git
@@ -94,7 +94,7 @@ cd ~/dev/qtpyvcp.conversational-gcode
 git checkout origin/python3
 python3 -m pip install -e .
 ```
-### Installation of MesaFlash:
+### Installation of MesaFlash
 ```
 cd dev/
 git clone https://github.com/LinuxCNC/mesaflash.git
