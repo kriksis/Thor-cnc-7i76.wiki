@@ -1,5 +1,5 @@
-## Steps how I installed Linuxcnc 2.9 + QtPyVCP + Probe_basic following various guides
-
+Steps how I installed Linuxcnc 2.9 + QtPyVCP + ProbeBasic GUI following various guides
+***
 **This install is intended for mesa card if you use Ethernet mesa card to run linuxcnc**
 ### Linuxcnc 2.9 install
 After fresh Debian 11 install:
