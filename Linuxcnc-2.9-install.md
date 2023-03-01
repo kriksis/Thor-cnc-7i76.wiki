@@ -1,1 +1,0 @@
-Steps how I installed Linuxcnc 2.9 
