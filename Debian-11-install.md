@@ -1,0 +1,1 @@
+Steps how i installed fresh Debian 11
