@@ -28,6 +28,7 @@ If using intel ethernet that in some cases looses the connection, there should b
 
 `sudo ethtool -C eth0 rx-usecs 0`
 
+https://unix.stackexchange.com/questions/645914/running-a-sudo-command-automatically-on-startup
 
 Replace the eth0 with the name of your ethernet connection, to find out right click on the network manager in the taskbar ( always on the right side, top or bottom depending on the flavour of Linux you are using ) and choose connection info. Sometimes that name is quite strange like " enp4s0 " or similar.
 Test the ping again and check the reply time.
